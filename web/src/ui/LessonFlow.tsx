@@ -147,7 +147,7 @@ function IntroStep({ step, onNext, onExit }: { step: Extract<Step, { kind: 'intr
       g.clip()
       // Lay the notes out so all of them are visible from the cursor.
       drawStaff(g, w, kbTop - 4, {
-        song, targets: targets.map((t) => ({ ...t, beat: t.beat * 0.35, beats: 4 })), states, beat: -Math.max(1.2, (w / 2 - 120) / 110 - (step.notes.length - 1) * 0.7), labels: st.labels === 'none' ? 'letters' : st.labels,
+        song, targets: targets.map((t) => ({ ...t, beat: t.beat * (step.notes.length > 5 ? 0.17 : step.notes.length > 3 ? 0.28 : 0.4), beats: 4 })), states, beat: 0, labels: st.labels === 'none' ? 'letters' : st.labels,
         ghosts: [], now: performance.now(), hands: [hand], waiting: true, bare: true,
       })
       g.restore()

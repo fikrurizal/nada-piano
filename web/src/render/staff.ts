@@ -82,7 +82,14 @@ export function drawStaff(g: CanvasRenderingContext2D, w: number, h: number, v: 
   const clefW = 4.2 * s + keySigW + (v.bare ? 0 : 2.4 * s)
   const cursorX = clefW + 3.5 * s
   const pxPerBeat = 7.5 * s
-  const xOf = (beat: number) => cursorX + (beat - v.beat) * pxPerBeat
+  let viewBeat = v.beat
+  if (v.bare && v.targets.length) {
+    // Static display: centre the notes in the space right of the clef.
+    const first = Math.min(...v.targets.map((t) => t.beat))
+    const last = Math.max(...v.targets.map((t) => t.beat))
+    viewBeat = (first + last) / 2 - ((clefW + w) / 2 - cursorX) / pxPerBeat
+  }
+  const xOf = (beat: number) => cursorX + (beat - viewBeat) * pxPerBeat
   const visible = (x: number) => x > clefW - 4 * s && x < w + 4 * s
 
   // Staff lines.
@@ -101,8 +108,8 @@ export function drawStaff(g: CanvasRenderingContext2D, w: number, h: number, v: 
   const sysBottom = staves[staves.length - 1].top + 4 * s
 
   // Cursor band.
-  g.fillStyle = 'rgba(108,76,245,0.10)'
-  g.fillRect(cursorX - s * 1.1, sysTop - 2 * s, s * 2.2, sysBottom - sysTop + 4 * s)
+  if (!v.bare) g.fillStyle = 'rgba(108,76,245,0.10)'
+  if (!v.bare) g.fillRect(cursorX - s * 1.1, sysTop - 2 * s, s * 2.2, sysBottom - sysTop + 4 * s)
 
   // Time signature at the start, then bar lines with bar numbers.
   const bpb = v.song.beatsPerBar
@@ -335,6 +342,7 @@ export function drawStaff(g: CanvasRenderingContext2D, w: number, h: number, v: 
   }
 
   // Cursor line.
+  if (v.bare) return
   g.strokeStyle = 'rgba(108,76,245,0.55)'
   g.lineWidth = 2
   line(g, cursorX, sysTop - 1.6 * s, cursorX, sysBottom + 1.6 * s)

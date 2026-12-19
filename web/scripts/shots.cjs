@@ -137,4 +137,13 @@ const tapKey = async (page, key, n = 1) => {
     await page.waitForTimeout(300)
     await shot('settings')
   }, { state: STATE() })
+  await run('10-intro-scale', ipad, async (page, shot) => {
+    await page.click('[aria-label="The C Scale"]')
+    await page.waitForTimeout(700)
+    await shot('intro')
+  }, { state: STATE({ level: 'reads' }) })
+
+  await run('11-onboard-phone', phoneP, async (page, shot) => {
+    await shot('welcome')
+  })
 })()
