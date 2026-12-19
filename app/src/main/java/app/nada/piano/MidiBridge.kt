@@ -10,6 +10,7 @@ import android.media.midi.MidiReceiver
 import android.os.Handler
 import android.os.Looper
 import org.json.JSONArray
+import org.json.JSONObject
 
 /**
  * Android WebView has no Web MIDI, so USB and Bluetooth MIDI keyboards are read here with
@@ -62,12 +63,12 @@ class MidiBridge(context: Context, private val send: (String) -> Unit) {
             m.registerDeviceCallback(object : MidiManager.DeviceCallback() {
                 override fun onDeviceAdded(device: MidiDeviceInfo) {
                     open(device)
-                    send("window.__nadaMidiDevices&&window.__nadaMidiDevices(${JSONArray.quote(names())})")
+                    send("window.__nadaMidiDevices&&window.__nadaMidiDevices(${JSONObject.quote(names())})")
                 }
 
                 override fun onDeviceRemoved(device: MidiDeviceInfo) {
                     opened.remove(device.id)
-                    send("window.__nadaMidiDevices&&window.__nadaMidiDevices(${JSONArray.quote(names())})")
+                    send("window.__nadaMidiDevices&&window.__nadaMidiDevices(${JSONObject.quote(names())})")
                 }
             }, handler)
         }
