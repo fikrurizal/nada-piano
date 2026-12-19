@@ -6,6 +6,8 @@ import android.content.pm.ActivityInfo
 import android.content.pm.PackageManager
 import android.media.AudioManager
 import android.os.Bundle
+import android.util.Log
+import android.webkit.ConsoleMessage
 import android.webkit.PermissionRequest
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
@@ -65,6 +67,11 @@ class MainActivity : ComponentActivity() {
                 request.url.host != WebViewAssetLoader.DEFAULT_DOMAIN
         }
         web.webChromeClient = object : WebChromeClient() {
+            override fun onConsoleMessage(m: ConsoleMessage): Boolean {
+                Log.i("NadaWeb", "${m.messageLevel()} ${m.sourceId()}:${m.lineNumber()} ${m.message()}")
+                return true
+            }
+
             override fun onPermissionRequest(request: PermissionRequest) {
                 if (!request.resources.contains(PermissionRequest.RESOURCE_AUDIO_CAPTURE)) {
                     request.deny()

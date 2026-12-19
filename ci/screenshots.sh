@@ -35,6 +35,7 @@ adb shell pm grant $PKG android.permission.RECORD_AUDIO || true
 sleep 5
 adb logcat -c
 adb shell am start -W -n "$PKG/.MainActivity" >/dev/null
+adb shell dumpsys package com.google.android.webview | grep -m1 versionName || true
 shot 00-welcome 10
 tap "Get started"; shot 01-level 3
 tap "Next"; shot 02-input 3
@@ -44,5 +45,5 @@ tap "Skip"; shot 05-learn 5
 adb shell input keyevent KEYCODE_BACK; shot 06-back-home 4
 
 adb logcat -d -b crash > "$OUT/crash.txt" || true
-adb logcat -d | grep -iE "nada|chromium|console|AndroidRuntime|FATAL" | tail -300 > "$OUT/logcat.txt" || true
+adb logcat -d | grep -iE "NadaWeb|nada|chromium|console|AndroidRuntime|FATAL" | tail -300 > "$OUT/logcat.txt" || true
 echo "crash log lines: $(wc -l < "$OUT/crash.txt")"
