@@ -1,0 +1,23 @@
+{
+  "name": "nada-piano",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/nunito": "^5.3.1",
+    "preact": "^11.3.0"
+  }
+}

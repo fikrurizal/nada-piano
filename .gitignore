@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+/captures
+*.keystore
+!debug-shared.keystore
+web/node_modules/
+web/dist/
+app/src/main/assets/www/

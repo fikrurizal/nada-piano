@@ -1,0 +1,158 @@
+name: Build
+
+on:
+  push:
+    branches: [main, "design/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Install
+        working-directory: web
+        run: npm ci
+      - name: Tests
+        working-directory: web
+        run: npm test
+      - name: Build web app
+        working-directory: web
+        run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-dist
+          path: web/dist
+      - name: Package for GitHub Pages
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  pages:
+    if: github.ref == 'refs/heads/main'
+    needs: web
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+  android:
+    needs: web
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: web-dist
+          path: app/src/main/assets/www
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build APKs
+        run: ./gradlew :app:assembleRelease :app:assembleDebug --stacktrace
+      - name: Lint
+        run: ./gradlew :app:lintRelease --stacktrace
+      - name: Collect APK
+        id: apk
+        run: |
+          VERSION="1.0.${GITHUB_RUN_NUMBER}"
+          mkdir -p out
+          cp app/build/outputs/apk/release/app-release.apk "out/Nada-${VERSION}.apk"
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+          echo "file=out/Nada-${VERSION}.apk" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nada-apk
+          path: out/*.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+      - name: Publish "latest" release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          FILE="${{ steps.apk.outputs.file }}"
+          TITLE="Nada ${{ steps.apk.outputs.version }}"
+          NOTES="Latest build from ${GITHUB_SHA::7}. Download the APK on your Android phone and open it to install. On iPhone or iPad, use the web version: https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+          if gh release view latest >/dev/null 2>&1; then
+            gh api -X PATCH "repos/${GITHUB_REPOSITORY}/git/refs/tags/latest" -f sha="${GITHUB_SHA}" -F force=true >/dev/null \
+              || gh api "repos/${GITHUB_REPOSITORY}/git/refs" -f ref=refs/tags/latest -f sha="${GITHUB_SHA}" >/dev/null
+            for a in $(gh release view latest --json assets -q '.assets[].name'); do gh release delete-asset latest "$a" --yes; done
+            gh release upload latest "$FILE" --clobber
+            gh release edit latest --title "$TITLE" --notes "$NOTES" --target "${GITHUB_SHA}" --draft=false --latest
+          else
+            gh release create latest "$FILE" --title "$TITLE" --notes "$NOTES" --target "${GITHUB_SHA}" --latest
+          fi
+      - name: Upload reports on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: app/build/reports/
+
+  screenshots:
+    needs: android
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: debug-apk
+          path: app/build/outputs/apk/debug
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Run on emulator and capture screens
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: true
+          disk-size: 3000M
+          ram-size: 3072M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -camera-back none
+          script: bash ci/screenshots.sh
+      - name: Publish screenshots to the ci-screenshots branch
+        if: always()
+        run: |
+          [ -d shots ] || exit 0
+          cd shots
+          BRANCH=ci-screenshots
+          [ "${GITHUB_REF}" = "refs/heads/main" ] || BRANCH=ci-screenshots-preview
+          git init -q -b "$BRANCH"
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          printf '# Emulator screenshots\n\nFrom %s, run %s.\n' "${GITHUB_SHA::7}" "${GITHUB_RUN_NUMBER}" > README.md
+          for f in *.png; do printf '\n### %s\n![%s](%s)\n' "$f" "$f" "$f" >> README.md; done
+          git add -A
+          git commit -qm "Screenshots for ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "$BRANCH"

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Four piano keys with a gold black key, inside the adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M32,38h9.5a1.5,1.5 0 0,1 1.5,1.5v29a1.5,1.5 0 0,1 -1.5,1.5h-8a1.5,1.5 0 0,1 -1.5,-1.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M44.5,38h9.5v30.5a1.5,1.5 0 0,1 -1.5,1.5h-6.5a1.5,1.5 0 0,1 -1.5,-1.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M55,38h9.5v30.5a1.5,1.5 0 0,1 -1.5,1.5h-6.5a1.5,1.5 0 0,1 -1.5,-1.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M65.5,38h9a1.5,1.5 0 0,1 1.5,1.5v29a1.5,1.5 0 0,1 -1.5,1.5h-7.5a1.5,1.5 0 0,1 -1.5,-1.5z" />
+    <path android:fillColor="#241A4D" android:pathData="M39,38h7v17a1.2,1.2 0 0,1 -1.2,1.2h-4.6a1.2,1.2 0 0,1 -1.2,-1.2z" />
+    <path android:fillColor="#FFB400" android:pathData="M50.5,38h7v17a1.2,1.2 0 0,1 -1.2,1.2h-4.6a1.2,1.2 0 0,1 -1.2,-1.2z" />
+    <path android:fillColor="#241A4D" android:pathData="M62,38h7v17a1.2,1.2 0 0,1 -1.2,1.2h-4.6a1.2,1.2 0 0,1 -1.2,-1.2z" />
+</vector>
