@@ -1,0 +1,272 @@
+12-19 11:09:31.606   521  1116 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=app.nada.piano/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-19 11:09:31.669   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{efbca1e com.google.android.youtube/10139} BLOCKED
+12-19 11:09:31.670   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{9fe62ff com.google.android.googlequicksearchbox/10132} BLOCKED
+12-19 11:09:31.675   829   848 V WindowManagerShell: Transition requested: android.os.BinderProxy@9c6e662 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.nada.piano/.MainActivity } baseActivity=ComponentInfo{app.nada.piano/app.nada.piano.MainActivity} topActivity=ComponentInfo{app.nada.piano/app.nada.piano.MainActivity} origActivity=null realActivity=ComponentInfo{app.nada.piano/app.nada.piano.MainActivity} numActivities=1 lastActiveTime=39547 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@5ae23f3} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{b0b88b0 app.nada.piano.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-19 11:09:31.682   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{f166a2a com.google.android.as/10125} BLOCKED
+12-19 11:09:31.701   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{73b13cd com.google.android.gm/10141} BLOCKED
+12-19 11:09:31.701   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{1be1482 com.google.android.devicelockcontroller/10182} BLOCKED
+12-19 11:09:31.701   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{6ba8793 com.google.android.dialer/10128} BLOCKED
+12-19 11:09:31.701   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{16cb3d0 com.google.android.contacts/10155} BLOCKED
+12-19 11:09:31.702   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{cf21fc9 com.google.android.partnersetup/10124} BLOCKED
+12-19 11:09:31.702   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{73cf6ce com.google.android.apps.youtube.music/10156} BLOCKED
+12-19 11:09:31.702   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{97c09ef com.google.android.cellbroadcastreceiver/10177} BLOCKED
+12-19 11:09:31.702   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{2b13cfc com.google.android.inputmethod.latin/10143} BLOCKED
+12-19 11:09:31.716   521   590 D CoreBackPreview: Window{a11580f u0 Splash Screen app.nada.piano}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@718a564, mPriority=0, mIsAnimationCallback=false}
+12-19 11:09:32.412   521   549 I ActivityManager: Start proc 2937:app.nada.piano/u0a192 for next-top-activity {app.nada.piano/app.nada.piano.MainActivity}
+12-19 11:09:32.649   521   538 V WindowManager: Sent Transition #8 createdAt=12-19 11:09:31.601 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.nada.piano/.MainActivity } baseActivity=ComponentInfo{app.nada.piano/app.nada.piano.MainActivity} topActivity=ComponentInfo{app.nada.piano/app.nada.piano.MainActivity} origActivity=null realActivity=ComponentInfo{app.nada.piano/app.nada.piano.MainActivity} numActivities=1 lastActiveTime=39547 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{c8451fa Task{82d162f #8 type=standard A=10192:app.nada.piano}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{6ad43ab app.nada.piano.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-19 11:09:32.649   521   538 V WindowManager:     info={id=8 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{c8451fa Task{82d162f #8 type=standard A=10192:app.nada.piano}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x5ba03cb sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{3a61a08 Task{101b76 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xe206230 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-19 11:09:32.800  2937  2937 I app.nada.piano: Late-enabling -Xcheck:jni
+12-19 11:09:32.849  2937  2937 I app.nada.piano: Using CollectorTypeCC GC.
+12-19 11:09:32.850  2937  2937 W app.nada.piano: Unexpected CPU variant for x86: x86_64.
+12-19 11:09:32.850  2937  2937 W app.nada.piano: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-19 11:09:33.030  1827  2945 W earchbox:search: Long monitor contention with owner BG Thread #0 (2177) at android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager()(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:22) waiters=0 in android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager() for 384ms
+12-19 11:09:33.272   521   549 I ActivityManager: Start proc 3138:com.google.android.webview:webview_service/u0a133 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-19 11:09:33.282  1592  1592 I AiAiEcho: AppFetcherImplV2 updateApps package:[app.nada.piano], userId:[0], reason:[package is added.].
+12-19 11:09:33.300  2937  2937 W ziparchive: Unable to open '/data/app/~~Ojml9rGosWSVn63LbE63NA==/app.nada.piano-RAO7mjyP-oGEgeRB7Pi0JQ==/base.dm': No such file or directory
+12-19 11:09:33.300  2937  2937 W ziparchive: Unable to open '/data/app/~~Ojml9rGosWSVn63LbE63NA==/app.nada.piano-RAO7mjyP-oGEgeRB7Pi0JQ==/base.dm': No such file or directory
+12-19 11:09:33.442  2937  2937 D nativeloader: Configuring clns-6 for other apk /data/app/~~Ojml9rGosWSVn63LbE63NA==/app.nada.piano-RAO7mjyP-oGEgeRB7Pi0JQ==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~Ojml9rGosWSVn63LbE63NA==/app.nada.piano-RAO7mjyP-oGEgeRB7Pi0JQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/app.nada.piano
+12-19 11:09:33.502  2937  2937 V GraphicsEnvironment: ANGLE GameManagerService for app.nada.piano: false
+12-19 11:09:33.502  2937  2937 V GraphicsEnvironment: app.nada.piano is not listed in per-application setting
+12-19 11:09:33.857  2937  2937 W app.nada.piano: Entry not found
+12-19 11:09:33.886  2937  2937 W app.nada.piano: Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+12-19 11:09:33.886  2937  2937 W app.nada.piano: Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+12-19 11:09:33.886  2937  2937 W app.nada.piano: Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+12-19 11:09:33.886  2937  2937 W app.nada.piano: Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-19 11:09:33.886  2937  2937 W app.nada.piano: Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-19 11:09:33.924   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{834d5ee com.android.cts.priv.ctsshim/10178} BLOCKED
+12-19 11:09:33.924   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{efbca1e com.google.android.youtube/10139} BLOCKED
+12-19 11:09:33.924   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{c945fdd com.android.internal.display.cutout.emulation.corner/10025} BLOCKED
+12-19 11:09:33.924   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{2505752 com.android.internal.display.cutout.emulation.double/10048} BLOCKED
+12-19 11:09:33.924   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{9fe62ff com.google.android.googlequicksearchbox/10132} BLOCKED
+12-19 11:09:33.924   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{23c5a23 com.google.android.onetimeinitializer/10126} BLOCKED
+12-19 11:09:33.926   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{6a0ea9b com.google.android.ext.shared/10100} BLOCKED
+12-19 11:09:33.931   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{6f93902 com.android.internal.systemui.navbar.gestural_wide_back/10007} BLOCKED
+12-19 11:09:33.931   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{1081213 com.android.virtualmachine.res/10176} BLOCKED
+12-19 11:09:33.931   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{3a3ac50 com.google.android.federatedcompute/10183} BLOCKED
+12-19 11:09:33.931   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{110ee49 com.android.managedprovisioning.auto_generated_rro_product__/10024} BLOCKED
+12-19 11:09:33.931   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{245e34e com.android.carrierconfig.auto_generated_rro_vendor__/10078} BLOCKED
+12-19 11:09:33.931   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{f57bc6f com.android.systemui.emulation.pixel_3_xl/10034} BLOCKED
+12-19 11:09:33.931   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{9f3d7c com.android.systemui.emulation.pixel_4_xl/10059} BLOCKED
+12-19 11:09:33.931   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{2712605 com.android.systemui.emulation.pixel_fold/10009} BLOCKED
+12-19 11:09:33.932   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{a0e65a com.android.simappdialog.auto_generated_rro_product__/10030} BLOCKED
+12-19 11:09:33.932   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{e4db08b com.android.htmlviewer/10115} BLOCKED
+12-19 11:09:33.932   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{960b568 com.google.android.health.connect.backuprestore/10171} BLOCKED
+12-19 11:09:33.932   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{be31d81 com.android.systemui.auto_generated_rro_product__/10031} BLOCKED
+12-19 11:09:33.932   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{5770e26 com.google.android.apps.messaging/10129} BLOCKED
+12-19 11:09:33.932   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{164ca67 com.google.android.soundpicker/10136} BLOCKED
+12-19 11:09:33.932   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{3fc014 com.google.android.marvin.talkbackoverlay/10077} BLOCKED
+12-19 11:09:33.932   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{b2310bd com.google.android.configupdater/10130} BLOCKED
+12-19 11:09:33.932   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{c35e6b2 com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+12-19 11:09:33.932   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{ee9a603 com.android.internal.emulation.pixel_6_pro/10018} BLOCKED
+12-19 11:09:33.933   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{362c980 com.android.internal.emulation.pixel_7_pro/10004} BLOCKED
+12-19 11:09:33.933   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{374fbb9 com.android.internal.emulation.pixel_8_pro/10058} BLOCKED
+12-19 11:09:33.933   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{797bbfe com.android.internal.emulation.pixel_3a/10053} BLOCKED
+12-19 11:09:33.934   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{b569f5f com.android.internal.emulation.pixel_4a/10011} BLOCKED
+12-19 11:09:33.936   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{aeafdac com.android.internal.emulation.pixel_6a/10023} BLOCKED
+12-19 11:09:33.936   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{e609a75 com.android.internal.emulation.pixel_7a/10033} BLOCKED
+12-19 11:09:33.936   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{9af9a0a com.google.android.overlay.googlewebview/10049} BLOCKED
+12-19 11:09:33.939   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{b54cd6 com.google.android.hotspot2.osulogin/10174} BLOCKED
+12-19 11:09:33.939   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{9dd5644 com.android.simappdialog/10112} BLOCKED
+12-19 11:09:33.940   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{1ea32d com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+12-19 11:09:33.940   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{4916062 com.android.internal.display.cutout.emulation.tall/10065} BLOCKED
+12-19 11:09:33.940   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{b1015f3 com.android.internal.systemui.navbar.threebutton/10068} BLOCKED
+12-19 11:09:33.941   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{97b92b0 com.android.camera2/10147} BLOCKED
+12-19 11:09:33.941   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{46f4529 com.android.systemui.auto_generated_rro_vendor__/10076} BLOCKED
+12-19 11:09:33.942   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{12920ae com.google.android.deskclock/10152} BLOCKED
+12-19 11:09:33.944   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{57f29dc com.android.internal.systemui.navbar.twobutton/10020} BLOCKED
+12-19 11:09:33.944   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{f166a2a com.google.android.as/10125} BLOCKED
+12-19 11:09:33.944   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{20e0ae5 com.google.android.gm/10141} BLOCKED
+12-19 11:09:33.944   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{96a99ba com.android.internal.systemui.navbar.gestural_extra_wide_back/10045} BLOCKED
+12-19 11:09:34.118   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{e896be com.android.systemui.emulation.pixel_3/10015} BLOCKED
+12-19 11:09:34.144  2937  3243 I cr_VariationsUtils: Failed reading seed file "/data/user/0/app.nada.piano/app_webview/variations_seed_new"
+12-19 11:09:34.147  2937  3243 I cr_VariationsUtils: Failed reading seed file "/data/user/0/app.nada.piano/app_webview/variations_seed"
+12-19 11:09:34.170   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{666e621 com.android.systemui.emulation.pixel_4/10037} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{2743a46 com.android.systemui.emulation.pixel_5/10071} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{d625407 com.android.systemui.emulation.pixel_6/10074} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{ce21934 com.android.systemui.emulation.pixel_7/10072} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{22ac35d com.android.systemui.emulation.pixel_8/10070} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{aa9b4d2 com.android.nfc.auto_generated_rro_product__/10027} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{bc629a3 com.android.printspooler/10104} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{b2194a0 com.android.emergency.auto_generated_rro_product__/10041} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{c553859 com.google.android.connectivity.resources.goldfish.overlay/10079} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{54a4c1e com.android.dreams.basic/10103} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{107bcff com.google.android.networkstack.tethering.emulator/10022} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{81b5acc com.android.providers.settings.auto_generated_rro_product__/10002} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{f180115 com.google.android.as.oss/10122} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{8cb0c2a com.android.traceur.auto_generated_rro_product__/10005} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{1be1482 com.google.android.devicelockcontroller/10182} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{ea52a1b com.google.android.dialer/10128} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{b0957b8 com.android.internal.emulation.pixel_3/10046} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{c049991 com.android.internal.emulation.pixel_4/10060} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{be5c0f6 com.android.internal.emulation.pixel_5/10012} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{5e24cf7 com.android.internal.emulation.pixel_6/10038} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{2d83764 com.android.internal.emulation.pixel_7/10067} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{2483dcd com.android.internal.emulation.pixel_8/10039} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{524f682 com.google.android.captiveportallogin/10113} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{e64c193 com.android.musicfx/10088} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{e9365d0 com.google.android.apps.docs/10153} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{9e0492 com.google.android.apps.maps/10154} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{ca7e9c9 com.google.android.modulemetadata/10146} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{72ff8ce com.google.android.markup/10135} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{a8fe3ef com.android.providers.settings.auto_generated_rro_vendor__/10080} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{910efc com.google.android.rkpdapp/10188} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{16cb3d0 com.google.android.contacts/10155} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{33c5985 com.android.server.telecom.auto_generated_rro_product__/10032} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{5d6d3da com.google.android.overlay.googleconfig/10055} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{5a0d00b com.android.chrome/10149} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{85e1ee8 com.android.bips.auto_generated_rro_product__/10035} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{cee0901 com.google.android.apps.customization.pixel/10145} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{fde53a6 com.google.android.tag/10082} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{78a61e7 com.google.android.overlay.permissioncontroller/10003} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{cf21fc9 com.google.android.partnersetup/10124} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{f6a4194 com.google.android.apps.wallpaper.nexus/10142} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{cb1343d com.google.android.apps.nexuslauncher/10168} BLOCKED
+12-19 11:09:34.174   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{98c0432 com.google.android.nearby.halfsheet/10181} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{cfbe78a com.android.theme.font.notoserifsource/10066} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{689d1fb com.google.android.safetycenter.resources/10189} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{9cb1218 com.android.internal.display.cutout.emulation.waterfall/10040} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{18a3471 com.android.internal.systemui.navbar.transparent/10029} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{438f256 com.google.android.connectivity.resources/10180} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{a9992d7 com.android.providers.contacts.auto_generated_rro_product__/10019} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{76b37c4 com.google.android.feedback/10162} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{93ca6ad com.google.android.printservice.recommendation/10109} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{69dde2 com.google.android.apps.photos/10140} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{72f0e06 com.google.android.calendar/10144} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{d7a8573 com.google.android.documentsui/10098} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{bc60c30 com.android.systemui.emulation.pixel_3a_xl/10021} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{82a00a9 com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{1cbf62e com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{e6e05cf com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{7b7bb5c com.google.mainline.telemetry/10151} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{978fe65 com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{d25473a com.android.providers.partnerbookmarks/10101} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{56f2feb com.android.wallpaper.livepicker/10089} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{bb33148 com.android.providers.telephony.auto_generated_rro_product__/10062} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{a001be1 com.android.phone.auto_generated_rro_vendor__/10081} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{b909d06 com.google.mainline.adservices/10137} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{50edfc7 com.android.imsserviceentitlement/10117} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{a6e19f4 com.google.android.healthconnect.controller/10170} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{381951d com.android.internal.emulation.pixel_2_xl/10016} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{b098392 com.android.internal.emulation.pixel_3_xl/10056} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{e0fb163 com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{a4ce160 com.android.internal.emulation.pixel_fold/10006} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{fa76619 com.android.bookmarkprovider/10114} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{bb846de com.google.android.overlay.pixelconfigcommon/10014} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{c200bf com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10050} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{18eb38c com.android.systemui.emulation.pixel_3a/10013} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{ebf4ad5 com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{5fdf2ea com.android.systemui.emulation.pixel_6a/10042} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{81fe9db com.android.systemui.emulation.pixel_7a/10017} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{9397c78 com.google.android.settings.intelligence/10118} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{28133c1 com.google.android.projection.gearhead/10123} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{e36bf51 com.google.android.uwb.resources/10185} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{70e0766 com.android.cts.ctsshim/10179} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{54053b6 com.google.android.wifi.resources/10172} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{aa948b7 com.google.android.wifi.dialog/10173} BLOCKED
+12-19 11:09:34.182   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{2c5e824 com.google.android.apps.wallpaper/10160} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{ad6ff8d com.google.android.odad/10121} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{375f542 com.android.settings.auto_generated_rro_product__/10028} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{cffb953 com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{73cf6ce com.google.android.apps.youtube.music/10156} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{c8b6290 com.android.bluetoothmidiservice/10106} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{ac10789 com.android.storagemanager.auto_generated_rro_product__/10026} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{97c09ef com.google.android.cellbroadcastreceiver/10177} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{172238e com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{24297af android.auto_generated_rro_product__/10069} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{ec17bc com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{2b13cfc com.google.android.inputmethod.latin/10143} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{b299345 android.auto_generated_rro_vendor__/10075} BLOCKED
+12-19 11:09:34.183   521  2254 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{7f0ea9a com.google.android.apps.restore/10120} BLOCKED
+12-19 11:09:34.446   521   549 I ActivityManager: Start proc 3286:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {app.nada.piano/org.chromium.content.app.SandboxedProcessService0:0}
+12-19 11:09:35.108  3286  3286 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-19 11:09:35.202  2937  3291 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-19 11:09:35.555  1592  1592 I AiAiEcho: AppFetcherImpl onPackageChanged app.nada.piano.
+12-19 11:09:35.556  1592  2856 I AiAiEcho: AppIndexer Package:[app.nada.piano] UserProfile:[0] Enabled:[true].
+12-19 11:09:35.556  1592  2856 I AiAiEcho: AppFetcherImplV2 updateApps package:[app.nada.piano], userId:[0], reason:[package is updated.].
+12-19 11:09:36.229   521   549 I ActivityManager: Start proc 3446:com.google.android.webview:webview_apk/u0a133 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-19 11:09:37.331   521  1768 D CoreBackPreview: Window{f17f82e u0 app.nada.piano/app.nada.piano.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@bf71d07, mPriority=0, mIsAnimationCallback=false}
+12-19 11:09:37.687   521   538 W ziparchive: Unable to open '/data/app/~~Ojml9rGosWSVn63LbE63NA==/app.nada.piano-RAO7mjyP-oGEgeRB7Pi0JQ==/base.dm': No such file or directory
+12-19 11:09:37.709   521  1988 W InputManager-JNI: Input channel object 'a11580f Splash Screen app.nada.piano (client)' was disposed without first being removed with the input manager!
+12-19 11:09:37.714   521  1645 D CoreBackPreview: Window{a11580f u0 Splash Screen app.nada.piano EXITING}: Setting back callback null
+12-19 11:09:37.731   521   538 I ActivityTaskManager: Displayed app.nada.piano/.MainActivity for user 0: +6s45ms
+12-19 11:09:37.970   521  1142 I ImeTracker: app.nada.piano:cfd79fee: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-19 11:09:37.971   521  1142 I ImeTracker: app.nada.piano:cfd79fee: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-19 11:09:37.977  1535  1535 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.nada.piano fieldId=0 fieldName=null extras=null}, false)
+12-19 11:09:38.079  3286  3354 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-19 11:09:38.136  2937  3357 D app.nada.piano: PlayerBase::PlayerBase()
+12-19 11:09:39.131  3446  3652 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-19 11:09:40.626  1448  3707 I BlockstoreStorage: Clearing Blockstore Data for package app.nada.piano [CONTEXT service_id=258 ]
+12-19 11:09:42.294   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{f6ad527 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-19 11:09:42.294   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{98d3d4 com.android.camera2/10147} BLOCKED
+12-19 11:09:42.294   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{b94f97d com.google.android.gm/10141} BLOCKED
+12-19 11:09:42.294   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{ea52a1b com.google.android.dialer/10128} BLOCKED
+12-19 11:09:42.294   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{6208072 com.google.android.rkpdapp/10188} BLOCKED
+12-19 11:09:42.294   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{d259cc3 com.google.android.contacts/10155} BLOCKED
+12-19 11:09:42.294   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{995940 com.google.android.apps.youtube.music/10156} BLOCKED
+12-19 11:09:42.466  1398  3514 I FontLog : Package app.nada.piano has no metadata [CONTEXT service_id=132 ]
+12-19 11:09:42.596  2937  3911 D ProfileInstaller: Installing profile for app.nada.piano
+12-19 11:09:43.329   521  1987 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{a49592d com.google.android.gm/10141} BLOCKED
+12-19 11:09:44.410   521  1142 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{cb4919d com.google.android.settings.intelligence/10118} BLOCKED
+12-19 11:09:44.412   521   535 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{9ae0612 com.google.android.settings.intelligence/10118} BLOCKED
+12-19 11:09:49.631  4575  4575 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 11:09:49.644  4575  4575 I AndroidRuntime: Using default boot image
+12-19 11:09:49.644  4575  4575 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:09:49.859  4575  4575 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-19 11:09:49.970  4575  4575 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-19 11:09:51.070  4575  4575 D AndroidRuntime: Shutting down VM
+12-19 11:09:52.299   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{72eb923 com.google.android.youtube/10139} BLOCKED
+12-19 11:09:52.299   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{f5fae20 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-19 11:09:52.299   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{f8b13d9 com.google.android.apps.messaging/10129} BLOCKED
+12-19 11:09:52.299   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{119c19e com.google.android.gm/10141} BLOCKED
+12-19 11:09:52.299   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{f29c47f com.google.android.devicelockcontroller/10182} BLOCKED
+12-19 11:09:52.299   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{7b55577 com.google.android.apps.maps/10154} BLOCKED
+12-19 11:09:52.299   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{7e18c4c com.google.android.rkpdapp/10188} BLOCKED
+12-19 11:09:52.300   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{2901495 com.google.android.settings.intelligence/10118} BLOCKED
+12-19 11:09:52.300   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{6de4e3f com.google.android.projection.gearhead/10123} BLOCKED
+12-19 11:09:54.094  4733  4733 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 11:09:54.097  4733  4733 I AndroidRuntime: Using default boot image
+12-19 11:09:54.097  4733  4733 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:09:54.154  4733  4733 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-19 11:09:54.210  4733  4733 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-19 11:09:55.263  4733  4733 D AndroidRuntime: Shutting down VM
+12-19 11:09:56.232  2937  2937 W app.nada.piano: Accessing hidden method Landroid/view/MotionEvent;->getEventTimeNano()J (unsupported, reflection, allowed)
+12-19 11:09:56.274  1535  1535 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.nada.piano fieldId=0 fieldName=null extras=null}, false)
+12-19 11:09:59.816  4850  4850 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 11:09:59.820  4850  4850 I AndroidRuntime: Using default boot image
+12-19 11:09:59.820  4850  4850 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:09:59.918  4850  4850 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-19 11:09:59.955  4850  4850 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-19 11:10:00.984  4850  4850 D AndroidRuntime: Shutting down VM
+12-19 11:10:03.844   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{7eaba63 com.google.android.apps.messaging/10129} BLOCKED
+12-19 11:10:03.844   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{f4db660 com.google.android.as/10125} BLOCKED
+12-19 11:10:03.844   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{fe81719 com.google.android.contacts/10155} BLOCKED
+12-19 11:10:05.635  5028  5028 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 11:10:05.643  5028  5028 I AndroidRuntime: Using default boot image
+12-19 11:10:05.646  5028  5028 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:10:05.741  5028  5028 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-19 11:10:05.803  5028  5028 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-19 11:10:06.656  4378  5067 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@dd5e432
+12-19 11:10:07.211  5028  5028 D AndroidRuntime: Shutting down VM
+12-19 11:10:07.262   521  1166 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{440500b com.google.android.settings.intelligence/10118} BLOCKED
+12-19 11:10:14.180   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{e6716b2 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-19 11:10:14.181   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{a7b1603 com.google.android.apps.messaging/10129} BLOCKED
+12-19 11:10:14.181   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{6f7980 com.google.android.as/10125} BLOCKED
+12-19 11:10:14.181   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{f7bebb9 com.google.android.gm/10141} BLOCKED
+12-19 11:10:14.181   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{3abebfe com.google.android.contacts/10155} BLOCKED
+12-19 11:10:14.229  5257  5257 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 11:10:14.247  5257  5257 I AndroidRuntime: Using default boot image
+12-19 11:10:14.247  5257  5257 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:10:14.423  5257  5257 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-19 11:10:14.503  5257  5257 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-19 11:10:23.347  5257  5257 D AndroidRuntime: Shutting down VM
+12-19 11:10:31.494   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{49fcb5e com.google.android.contacts/10155} BLOCKED
+12-19 11:10:31.795  5467  5467 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-19 11:10:31.815  5467  5467 I AndroidRuntime: Using default boot image
+12-19 11:10:31.815  5467  5467 I AndroidRuntime: Leaving lock profiling enabled
+12-19 11:10:31.942  5467  5467 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-19 11:10:31.987  5467  5467 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-19 11:10:33.685  5467  5467 D AndroidRuntime: Shutting down VM
+12-19 11:10:35.537  1535  1535 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.nada.piano fieldId=0 fieldName=null extras=null}, true)
+12-19 11:10:35.538   521   596 I WindowManager: finishDrawing of orientation change: Window{f17f82e u0 app.nada.piano/app.nada.piano.MainActivity} 132ms
+12-19 11:10:35.567   521   538 V WindowManager:     info={id=9 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{c8451fa Task{82d162f #8 type=standard A=10192:app.nada.piano}}} m=CHANGE f=NONE p=WCT{RemoteToken{1d94ef8 DefaultTaskDisplayArea@34387327}} leash=Surface(name=Task=8)/@0x5ba03cb sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:0},{WCT{RemoteToken{1d94ef8 DefaultTaskDisplayArea@34387327}} m=CHANGE f=NONE p=WCT{RemoteToken{6357f00 Display{#0 state=ON size=2400x1080 ROTATION_90}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xe107373 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1},{WCT{RemoteToken{6357f00 Display{#0 state=ON size=2400x1080 ROTATION_90}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0xabf37f2 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1}]}
+12-19 11:10:42.572   521   572 I AppsFilter: interaction: PackageSetting{c05ee59 app.nada.piano/10192} -> PackageSetting{bab809c com.google.android.contacts/10155} BLOCKED
